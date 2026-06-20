@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='manifest.lkml', path='manifest.lkml', title='manifest', type='project', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

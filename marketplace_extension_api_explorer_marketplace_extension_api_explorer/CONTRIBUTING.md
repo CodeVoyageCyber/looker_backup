@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': True}, id='CONTRIBUTING.md', path='CONTRIBUTING.md', title='CONTRIBUTING', type='documentation', extension='.md', mime_type='text/plain', editable=False, git_status=None)

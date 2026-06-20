@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/hk_hedgefund_tickers.view.lkml', path='views/hk_hedgefund_tickers.view.lkml', title='hk_hedgefund_tickers.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

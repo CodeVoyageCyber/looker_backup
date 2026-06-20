@@ -1,0 +1,90 @@
+Looker Dashboard URLs - Ride Hailing and Food Delivery
+======================================================================
+
+1. 1a. Category & Brand Overview | Double Jeopardy
+   https://eurekaai.cloud.looker.com:19999/dashboards/33
+
+2. 7d. Market Share & Reach (Physical Availability) - Category Usage intensity
+   https://eurekaai.cloud.looker.com:19999/dashboards/34
+
+3. 2b. Customer Profile Similarity - Gender (Same Customers)
+   https://eurekaai.cloud.looker.com:19999/dashboards/35
+
+4. 4a. Category Headroom - How Many customers in my Target Audience?
+   https://eurekaai.cloud.looker.com:19999/dashboards/43
+
+5. 2a. Customer Profile Similarity - Age (Same Customers)
+   https://eurekaai.cloud.looker.com:19999/dashboards/44
+
+6. 2c. Customer Profile Similarity - Engagement (Same Customers)
+   https://eurekaai.cloud.looker.com:19999/dashboards/45
+
+7. 2d. Customer Profile Similarity - Category Intensity (Same Customers)
+   https://eurekaai.cloud.looker.com:19999/dashboards/46
+
+8. 2i. Customer Profile Similarity - User Churn vs last month
+   https://eurekaai.cloud.looker.com:19999/dashboards/47
+
+9. 2g. Customer Profile Similarity - Home Province top 8
+   https://eurekaai.cloud.looker.com:19999/dashboards/48
+
+10. 2h. Customer Profile Similarity - Pre-Paid vs Post-Paid
+   https://eurekaai.cloud.looker.com:19999/dashboards/49
+
+11. 7a. Market Share & Reach (Physical Availability) - Geography (Province)
+   https://eurekaai.cloud.looker.com:19999/dashboards/50
+
+12. 7c. Market Share & Reach (Physical Availability) - Category Usage Engagement
+   https://eurekaai.cloud.looker.com:19999/dashboards/51
+
+13. 8a. Mobility - Brand share of Routes by location
+   https://eurekaai.cloud.looker.com:19999/dashboards/55
+
+14. 1b. Daily Trends - Topline - Nation
+   https://eurekaai.cloud.looker.com:19999/dashboards/67
+
+15. 1c. Daily Trends - By Geography
+   https://eurekaai.cloud.looker.com:19999/dashboards/68
+
+16. 1g. Daily Trends - By New & Repeat Users
+   https://eurekaai.cloud.looker.com:19999/dashboards/69
+
+17. 8f. Mobility - Performance by Category Intensity
+   https://eurekaai.cloud.looker.com:19999/dashboards/70
+
+18. 8b. Mobility - Supply, Demand & Ratios (Ride Hailing)
+   https://eurekaai.cloud.looker.com:19999/dashboards/71
+
+19. 8d. Mobility - Brand Share of Time of Day Slots
+   https://eurekaai.cloud.looker.com:19999/dashboards/73
+
+20. 6a. Where do category Users Visit - Channel
+   https://eurekaai.cloud.looker.com:19999/dashboards/76
+
+21. 8x. Hex3 - District Demand
+   https://eurekaai.cloud.looker.com:19999/dashboards/77
+
+22. 8c. Mobility - Average Distance of Rides vs Number of sessions by Start point
+   https://eurekaai.cloud.looker.com:19999/dashboards/78
+
+23. 8e. Mobility - Most Popular Routes in Jakarta
+   https://eurekaai.cloud.looker.com:19999/dashboards/79
+
+24. 3a. Duplication & Share of Requirements
+   https://eurekaai.cloud.looker.com:19999/dashboards/83
+
+25. 4d. Brand Customer Headroom - Brand share of Growth Segments
+   https://eurekaai.cloud.looker.com:19999/dashboards/84
+
+26. 1d. Daily Trends - By Engagement
+   https://eurekaai.cloud.looker.com:19999/dashboards/95
+
+27. 1e. Daily Trends - By Intensity
+   https://eurekaai.cloud.looker.com:19999/dashboards/96
+
+28. 1f. Daily Trends - By SES
+   https://eurekaai.cloud.looker.com:19999/dashboards/97
+
+29. 7b. Market Share & Reach (Physical Availability) - Geography (District)
+   https://eurekaai.cloud.looker.com:19999/dashboards/98
+

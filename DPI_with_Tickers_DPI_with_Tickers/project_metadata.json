@@ -1,0 +1,9 @@
+{
+  "id": "DPI_with_Tickers",
+  "name": "DPI_with_Tickers",
+  "git_remote_url": "../../bare_models/DPI_with_Tickers.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/xl_q1_24.model.lkml', path='models/xl_q1_24.model.lkml', title='xl_q1_24.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

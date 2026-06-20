@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/DPI_with_Tickers_IOH.model.lkml', path='models/DPI_with_Tickers_IOH.model.lkml', title='DPI_with_Tickers_IOH.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

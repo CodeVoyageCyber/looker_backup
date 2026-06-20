@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/General/new_test.view.lkml', path='views/General/new_test.view.lkml', title='new_test.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

@@ -1,0 +1,9 @@
+{
+  "id": "ftr_marketintel_profile_monthly_xl",
+  "name": "ftr_marketintel_profile_monthly_xl",
+  "git_remote_url": "../../bare_models/ftr_marketintel_profile_monthly_xl.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

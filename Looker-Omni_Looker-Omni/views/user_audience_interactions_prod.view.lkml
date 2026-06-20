@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/user_audience_interactions_prod.view.lkml', path='views/user_audience_interactions_prod.view.lkml', title='user_audience_interactions_prod.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

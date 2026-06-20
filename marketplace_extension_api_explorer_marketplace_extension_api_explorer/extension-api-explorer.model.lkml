@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='extension-api-explorer.model.lkml', path='extension-api-explorer.model.lkml', title='extension-api-explorer.model', type='model', extension='.lkml', mime_type='text/plain', editable=False, git_status=None)

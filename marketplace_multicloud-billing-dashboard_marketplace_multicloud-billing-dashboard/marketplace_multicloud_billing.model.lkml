@@ -1,0 +1,1 @@
+ProjectFile(can={}, id='marketplace_multicloud_billing.model.lkml', path='marketplace_multicloud_billing.model.lkml', title='marketplace_multicloud_billing.model', type='model', extension='.lkml', mime_type='text/plain', editable=False, git_status=None)

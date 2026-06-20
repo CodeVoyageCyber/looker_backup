@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/daily_ftr_marketintel_profile_xl.model.lkml', path='models/daily_ftr_marketintel_profile_xl.model.lkml', title='daily_ftr_marketintel_profile_xl.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

@@ -1,0 +1,9 @@
+{
+  "id": "Looker-Omni",
+  "name": "Looker-Omni",
+  "git_remote_url": "../../bare_models/Looker-Omni.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

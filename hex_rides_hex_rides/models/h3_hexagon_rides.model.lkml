@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/h3_hexagon_rides.model.lkml', path='models/h3_hexagon_rides.model.lkml', title='h3_hexagon_rides.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

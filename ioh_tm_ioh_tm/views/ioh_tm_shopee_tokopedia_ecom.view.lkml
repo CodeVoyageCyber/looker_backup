@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/ioh_tm_shopee_tokopedia_ecom.view.lkml', path='views/ioh_tm_shopee_tokopedia_ecom.view.lkml', title='ioh_tm_shopee_tokopedia_ecom.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

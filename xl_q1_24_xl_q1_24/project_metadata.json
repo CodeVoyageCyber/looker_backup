@@ -1,0 +1,9 @@
+{
+  "id": "xl_q1_24",
+  "name": "xl_q1_24",
+  "git_remote_url": "../../bare_models/xl_q1_24.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

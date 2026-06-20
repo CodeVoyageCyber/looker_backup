@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/dpi_with_tickers.view.lkml', path='views/dpi_with_tickers.view.lkml', title='dpi_with_tickers.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

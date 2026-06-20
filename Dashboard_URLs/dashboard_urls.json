@@ -1,0 +1,176 @@
+[
+  {
+    "id": "33",
+    "title": "1a. Category & Brand Overview | Double Jeopardy",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/33",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/33?pdf"
+  },
+  {
+    "id": "34",
+    "title": "7d. Market Share & Reach (Physical Availability) - Category Usage intensity",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/34",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/34?pdf"
+  },
+  {
+    "id": "35",
+    "title": "2b. Customer Profile Similarity - Gender (Same Customers)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/35",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/35?pdf"
+  },
+  {
+    "id": "43",
+    "title": "4a. Category Headroom - How Many customers in my Target Audience?",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/43",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/43?pdf"
+  },
+  {
+    "id": "44",
+    "title": "2a. Customer Profile Similarity - Age (Same Customers)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/44",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/44?pdf"
+  },
+  {
+    "id": "45",
+    "title": "2c. Customer Profile Similarity - Engagement (Same Customers)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/45",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/45?pdf"
+  },
+  {
+    "id": "46",
+    "title": "2d. Customer Profile Similarity - Category Intensity (Same Customers)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/46",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/46?pdf"
+  },
+  {
+    "id": "47",
+    "title": "2i. Customer Profile Similarity - User Churn vs last month",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/47",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/47?pdf"
+  },
+  {
+    "id": "48",
+    "title": "2g. Customer Profile Similarity - Home Province top 8",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/48",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/48?pdf"
+  },
+  {
+    "id": "49",
+    "title": "2h. Customer Profile Similarity - Pre-Paid vs Post-Paid",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/49",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/49?pdf"
+  },
+  {
+    "id": "50",
+    "title": "7a. Market Share & Reach (Physical Availability) - Geography (Province)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/50",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/50?pdf"
+  },
+  {
+    "id": "51",
+    "title": "7c. Market Share & Reach (Physical Availability) - Category Usage Engagement",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/51",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/51?pdf"
+  },
+  {
+    "id": "55",
+    "title": "8a. Mobility - Brand share of Routes by location",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/55",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/55?pdf"
+  },
+  {
+    "id": "67",
+    "title": "1b. Daily Trends - Topline - Nation",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/67",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/67?pdf"
+  },
+  {
+    "id": "68",
+    "title": "1c. Daily Trends - By Geography",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/68",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/68?pdf"
+  },
+  {
+    "id": "69",
+    "title": "1g. Daily Trends - By New & Repeat Users",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/69",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/69?pdf"
+  },
+  {
+    "id": "70",
+    "title": "8f. Mobility - Performance by Category Intensity",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/70",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/70?pdf"
+  },
+  {
+    "id": "71",
+    "title": "8b. Mobility - Supply, Demand & Ratios (Ride Hailing)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/71",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/71?pdf"
+  },
+  {
+    "id": "73",
+    "title": "8d. Mobility - Brand Share of Time of Day Slots",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/73",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/73?pdf"
+  },
+  {
+    "id": "76",
+    "title": "6a. Where do category Users Visit - Channel",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/76",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/76?pdf"
+  },
+  {
+    "id": "77",
+    "title": "8x. Hex3 - District Demand",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/77",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/77?pdf"
+  },
+  {
+    "id": "78",
+    "title": "8c. Mobility - Average Distance of Rides vs Number of sessions by Start point",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/78",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/78?pdf"
+  },
+  {
+    "id": "79",
+    "title": "8e. Mobility - Most Popular Routes in Jakarta",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/79",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/79?pdf"
+  },
+  {
+    "id": "83",
+    "title": "3a. Duplication & Share of Requirements",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/83",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/83?pdf"
+  },
+  {
+    "id": "84",
+    "title": "4d. Brand Customer Headroom - Brand share of Growth Segments",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/84",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/84?pdf"
+  },
+  {
+    "id": "95",
+    "title": "1d. Daily Trends - By Engagement",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/95",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/95?pdf"
+  },
+  {
+    "id": "96",
+    "title": "1e. Daily Trends - By Intensity",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/96",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/96?pdf"
+  },
+  {
+    "id": "97",
+    "title": "1f. Daily Trends - By SES",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/97",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/97?pdf"
+  },
+  {
+    "id": "98",
+    "title": "7b. Market Share & Reach (Physical Availability) - Geography (District)",
+    "url": "https://eurekaai.cloud.looker.com:19999/dashboards/98",
+    "pdf_url": "https://eurekaai.cloud.looker.com:19999/dashboards/98?pdf"
+  }
+]

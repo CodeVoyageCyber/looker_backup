@@ -1,0 +1,9 @@
+{
+  "id": "ioh_competition_data_model",
+  "name": "ioh_competition_data_model",
+  "git_remote_url": "../../bare_models/ioh_competition_data_model.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

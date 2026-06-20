@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/ksa_mobility_new.model.lkml', path='models/ksa_mobility_new.model.lkml', title='ksa_mobility_new.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

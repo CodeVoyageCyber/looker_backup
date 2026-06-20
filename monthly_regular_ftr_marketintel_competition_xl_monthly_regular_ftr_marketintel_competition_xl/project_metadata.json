@@ -1,0 +1,9 @@
+{
+  "id": "monthly_regular_ftr_marketintel_competition_xl",
+  "name": "monthly_regular_ftr_marketintel_competition_xl",
+  "git_remote_url": "../../bare_models/monthly_regular_ftr_marketintel_competition_xl.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

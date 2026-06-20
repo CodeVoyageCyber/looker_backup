@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/marketintel_active_users.view.lkml', path='views/marketintel_active_users.view.lkml', title='marketintel_active_users.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

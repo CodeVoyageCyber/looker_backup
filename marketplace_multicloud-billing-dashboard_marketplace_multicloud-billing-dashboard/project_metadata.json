@@ -1,0 +1,9 @@
+{
+  "id": "marketplace_multicloud-billing-dashboard",
+  "name": "marketplace_multicloud-billing-dashboard",
+  "git_remote_url": "../../bare_models/marketplace_multicloud-billing-dashboard.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

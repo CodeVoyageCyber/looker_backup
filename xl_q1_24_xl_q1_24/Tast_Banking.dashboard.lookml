@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='Tast_Banking.dashboard.lookml', path='Tast_Banking.dashboard.lookml', title='Tast_Banking.dashboard', type='dashboard', extension='.lookml', mime_type='text/plain', editable=True, git_status=None)

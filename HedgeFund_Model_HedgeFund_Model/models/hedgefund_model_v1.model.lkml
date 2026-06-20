@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/hedgefund_model_v1.model.lkml', path='models/hedgefund_model_v1.model.lkml', title='hedgefund_model_v1.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

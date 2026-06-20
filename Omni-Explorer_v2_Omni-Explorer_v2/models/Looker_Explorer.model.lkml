@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/Looker_Explorer.model.lkml', path='models/Looker_Explorer.model.lkml', title='Looker_Explorer.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

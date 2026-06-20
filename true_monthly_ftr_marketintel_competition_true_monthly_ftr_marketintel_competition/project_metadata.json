@@ -1,0 +1,9 @@
+{
+  "id": "true_monthly_ftr_marketintel_competition",
+  "name": "true_monthly_ftr_marketintel_competition",
+  "git_remote_url": "../../bare_models/true_monthly_ftr_marketintel_competition.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

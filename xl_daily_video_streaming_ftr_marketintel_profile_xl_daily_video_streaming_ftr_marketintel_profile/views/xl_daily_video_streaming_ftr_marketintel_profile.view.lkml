@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/xl_daily_video_streaming_ftr_marketintel_profile.view.lkml', path='views/xl_daily_video_streaming_ftr_marketintel_profile.view.lkml', title='xl_daily_video_streaming_ftr_marketintel_profile.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

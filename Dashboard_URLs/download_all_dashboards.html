@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Looker Dashboards as PDF</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4285f4;
+            padding-bottom: 10px;
+        }
+        .instructions {
+            background-color: #e8f0fe;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .dashboard-list {
+            margin-top: 20px;
+        }
+        .dashboard-item {
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4285f4;
+            border-radius: 4px;
+        }
+        .dashboard-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            margin-right: 10px;
+            background-color: #4285f4;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background-color: #357ae8;
+        }
+        .btn-download-all {
+            display: block;
+            width: 200px;
+            text-align: center;
+            margin: 20px auto;
+            padding: 12px 24px;
+            background-color: #34a853;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .btn-download-all:hover {
+            background-color: #2d8e47;
+        }
+    </style>
+    <script>
+        function downloadAll() {
+            const urls = [
+                "https://eurekaai.cloud.looker.com:19999/dashboards/33.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/34.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/35.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/43.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/44.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/45.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/46.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/47.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/48.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/49.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/50.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/51.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/55.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/67.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/68.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/69.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/70.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/71.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/73.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/76.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/77.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/78.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/79.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/83.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/84.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/95.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/96.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/97.pdf",
+                "https://eurekaai.cloud.looker.com:19999/dashboards/98.pdf",
+            ];
+
+            let delay = 0;
+            urls.forEach((url, index) => {
+                setTimeout(() => {
+                    window.open(url, '_blank');
+                }, delay);
+                delay += 1000; // 1 second delay between each
+            });
+
+            alert('Opening all ' + urls.length + ' dashboards for PDF download.\nPlease log in to Looker in the first tab if prompted.');
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>Looker Dashboard PDF Export</h1>
+
+        <div class="instructions">
+            <h3>Instructions:</h3>
+            <ol>
+                <li><strong>Make sure you're logged into Looker</strong> in this browser</li>
+                <li>Click the "Download All Dashboards" button below</li>
+                <li>Your browser will open a new tab for each dashboard</li>
+                <li>Each tab will automatically trigger PDF download</li>
+                <li>Allow pop-ups if your browser blocks them</li>
+            </ol>
+            <p><strong>Note:</strong> You must be logged into Looker for this to work.</p>
+        </div>
+
+        <a href="javascript:downloadAll()" class="btn btn-download-all">📥 Download All Dashboards</a>
+
+        <h2>Individual Dashboards ({len(target_dashboards)})</h2>
+        <div class="dashboard-list">
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">1. 1a. Category & Brand Overview | Double Jeopardy</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/33" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/33.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">2. 7d. Market Share & Reach (Physical Availability) - Category Usage intensity</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/34" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/34.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">3. 2b. Customer Profile Similarity - Gender (Same Customers)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/35" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/35.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">4. 4a. Category Headroom - How Many customers in my Target Audience?</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/43" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/43.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">5. 2a. Customer Profile Similarity - Age (Same Customers)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/44" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/44.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">6. 2c. Customer Profile Similarity - Engagement (Same Customers)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/45" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/45.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">7. 2d. Customer Profile Similarity - Category Intensity (Same Customers)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/46" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/46.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">8. 2i. Customer Profile Similarity - User Churn vs last month</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/47" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/47.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">9. 2g. Customer Profile Similarity - Home Province top 8</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/48" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/48.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">10. 2h. Customer Profile Similarity - Pre-Paid vs Post-Paid</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/49" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/49.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">11. 7a. Market Share & Reach (Physical Availability) - Geography (Province)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/50" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/50.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">12. 7c. Market Share & Reach (Physical Availability) - Category Usage Engagement</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/51" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/51.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">13. 8a. Mobility - Brand share of Routes by location</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/55" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/55.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">14. 1b. Daily Trends - Topline - Nation</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/67" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/67.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">15. 1c. Daily Trends - By Geography</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/68" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/68.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">16. 1g. Daily Trends - By New & Repeat Users</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/69" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/69.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">17. 8f. Mobility - Performance by Category Intensity</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/70" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/70.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">18. 8b. Mobility - Supply, Demand & Ratios (Ride Hailing)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/71" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/71.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">19. 8d. Mobility - Brand Share of Time of Day Slots</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/73" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/73.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">20. 6a. Where do category Users Visit - Channel</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/76" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/76.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">21. 8x. Hex3 - District Demand</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/77" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/77.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">22. 8c. Mobility - Average Distance of Rides vs Number of sessions by Start point</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/78" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/78.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">23. 8e. Mobility - Most Popular Routes in Jakarta</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/79" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/79.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">24. 3a. Duplication & Share of Requirements</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/83" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/83.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">25. 4d. Brand Customer Headroom - Brand share of Growth Segments</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/84" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/84.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">26. 1d. Daily Trends - By Engagement</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/95" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/95.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">27. 1e. Daily Trends - By Intensity</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/96" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/96.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">28. 1f. Daily Trends - By SES</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/97" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/97.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+            <div class="dashboard-item">
+                <div class="dashboard-title">29. 7b. Market Share & Reach (Physical Availability) - Geography (District)</div>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/98" target="_blank" class="btn">View Dashboard</a>
+                <a href="https://eurekaai.cloud.looker.com:19999/dashboards/98.pdf" target="_blank" class="btn">Download PDF</a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

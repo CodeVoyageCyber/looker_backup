@@ -1,0 +1,9 @@
+{
+  "id": "xl_daily_video_streaming_ftr_marketintel_profile",
+  "name": "xl_daily_video_streaming_ftr_marketintel_profile",
+  "git_remote_url": "../../bare_models/xl_daily_video_streaming_ftr_marketintel_profile.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

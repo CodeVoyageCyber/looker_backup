@@ -1,0 +1,9 @@
+{
+  "id": "KSA_Mike_test",
+  "name": "KSA_Mike_test",
+  "git_remote_url": "../../bare_models/KSA_Mike_test.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

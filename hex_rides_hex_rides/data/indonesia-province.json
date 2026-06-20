@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': True}, id='data/indonesia-province.json', path='data/indonesia-province.json', title='indonesia-province', type='data', extension='.json', mime_type='application/json', editable=True, git_status=None)

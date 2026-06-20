@@ -1,0 +1,9 @@
+{
+  "id": "Omni-Explorer_v2",
+  "name": "Omni-Explorer_v2",
+  "git_remote_url": "../../bare_models/Omni-Explorer_v2.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

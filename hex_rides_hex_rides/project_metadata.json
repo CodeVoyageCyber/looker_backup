@@ -1,0 +1,9 @@
+{
+  "id": "hex_rides",
+  "name": "hex_rides",
+  "git_remote_url": "git@bitbucket.org:eurekaanalytics/looker_omni3.0.git",
+  "git_service_name": "bitbucket",
+  "pull_request_mode": "PullRequestMode.links",
+  "uses_git": true,
+  "is_example": false
+}

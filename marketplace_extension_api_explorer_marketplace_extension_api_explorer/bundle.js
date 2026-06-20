@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': True}, id='bundle.js', path='bundle.js', title='bundle', type='javascript', extension='.js', mime_type='application/javascript', editable=False, git_status=None)

@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='marketplace_lock.lkml', path='marketplace_lock.lkml', title='marketplace_lock', type='marketplace_lock', extension='.lkml', mime_type='text/plain', editable=False, git_status=None)

@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='models/looker_omni_category.model.lkml', path='models/looker_omni_category.model.lkml', title='looker_omni_category.model', type='model', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

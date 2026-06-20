@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/V2_ioh_marketintel_competition_monthly.view.lkml', path='views/V2_ioh_marketintel_competition_monthly.view.lkml', title='V2_ioh_marketintel_competition_monthly.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

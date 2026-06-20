@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/Banking/xl_all_banking_monthly.view.lkml', path='views/Banking/xl_all_banking_monthly.view.lkml', title='xl_all_banking_monthly.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

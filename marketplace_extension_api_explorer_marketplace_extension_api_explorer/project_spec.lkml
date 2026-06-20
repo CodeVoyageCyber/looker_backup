@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='project_spec.lkml', path='project_spec.lkml', title='project_spec', type='project_spec', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

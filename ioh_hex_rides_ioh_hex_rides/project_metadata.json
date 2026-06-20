@@ -1,0 +1,9 @@
+{
+  "id": "ioh_hex_rides",
+  "name": "ioh_hex_rides",
+  "git_remote_url": "../../bare_models/ioh_hex_rides.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}

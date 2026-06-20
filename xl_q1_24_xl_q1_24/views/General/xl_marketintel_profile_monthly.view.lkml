@@ -1,0 +1,1 @@
+ProjectFile(can={'diff': False, 'edit': False, 'revert': False, 'show_raw': False}, id='views/General/xl_marketintel_profile_monthly.view.lkml', path='views/General/xl_marketintel_profile_monthly.view.lkml', title='xl_marketintel_profile_monthly.view', type='view', extension='.lkml', mime_type='text/plain', editable=True, git_status=None)

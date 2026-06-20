@@ -1,0 +1,9 @@
+{
+  "id": "ksa_mobility_new",
+  "name": "ksa_mobility_new",
+  "git_remote_url": "../../bare_models/ksa_mobility_new.git",
+  "git_service_name": null,
+  "pull_request_mode": "PullRequestMode.off",
+  "uses_git": true,
+  "is_example": false
+}
